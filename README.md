@@ -106,7 +106,7 @@ flowchart LR
 - **2027.01 onwards:** available for full-time internship
 - **Target:** robotics base software / Linux systems / embedded software / sensor validation
 - **Current work:** JetRover navigation + dual-IMU validation + eBPF runtime observability
-- **Open source:** 100+ stars across repositories, including **93★ / 19 forks** Simulink tutorial
+- **Open source:** 100+ stars across repositories as of Dec 2026, including **93★ / 19 forks** Simulink tutorial
 
 ---
 
