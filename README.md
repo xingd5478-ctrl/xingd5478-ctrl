@@ -36,7 +36,7 @@
 - 10 × 4 waypoint runs: **95% targets**, **80% full missions**
 - **0.15 m** endpoint error · 4.6 m loop with **0.58 m** open-loop odom drift
 - Solved TF conflict, TEB narrow-corridor deadlock, `/scan_front` costmap
-- [Repository →](https://github.com/xingd5478-ctrl/jetrover-autonomy)
+- [Repository →](https://github.com/xingd5478-ctrl/jetrover-autonomy) · [Live site →](https://xingd5478-ctrl.github.io/jetrover-autonomy/)
 
 </td>
 <td width="50%" valign="top">
