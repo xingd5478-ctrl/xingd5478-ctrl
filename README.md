@@ -48,7 +48,7 @@
 - 2 h / **720k frames**; Allan variance / R-Q mapping
 - JetRover: 100 Hz self + 50 Hz car IMU; E0–E5/E7
 - 90° heading PID: **0.03° overshoot**, 3.97 s settling
-- [Repository →](https://github.com/xingd5478-ctrl/STM32-MPU6050-System)
+- [Early STM32 repo →](https://github.com/xingd5478-ctrl/STM32-MPU6050-System) · JetRover dual-IMU E0–E5/E7: graduation project (2026)
 
 </td>
 </tr>
